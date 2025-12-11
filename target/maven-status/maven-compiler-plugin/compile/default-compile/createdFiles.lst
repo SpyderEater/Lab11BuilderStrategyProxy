@@ -1,0 +1,17 @@
+com\example\Gender.class
+com\example\Client.class
+com\example\ProxyImage.class
+com\example\RealImage$ConfettiPanel.class
+com\example\Main.class
+com\example\User.class
+com\example\SimpleMailSender.class
+com\example\User$Builder.class
+com\example\MyImage.class
+com\example\GiftLetterStrategy.class
+com\example\RealImage.class
+com\example\MailInfo.class
+com\example\MailSender.class
+com\example\MailBox.class
+com\example\LetterStrategy.class
+com\example\User$1.class
+com\example\BirthdayLetterStrategy.class
